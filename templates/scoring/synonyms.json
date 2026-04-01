@@ -1,0 +1,27 @@
+{
+  "_description": "Synonym expansion map. When a query token matches a key, the corresponding values are added as additional search tokens at reduced scoring weight.",
+  "_version": "0.4.0",
+  "_usage": "For each query token, look up expansions. Add matched synonyms to the query at 0.5x weight multiplier.",
+  "synonyms": {
+    "send": ["message", "communicate", "deliver", "notify", "tell"],
+    "message": ["send", "communicate", "msg", "chat", "tell"],
+    "remember": ["store", "memory", "save", "record", "keep"],
+    "search": ["find", "query", "lookup", "discover", "locate"],
+    "create": ["generate", "build", "make", "new", "produce"],
+    "generate": ["create", "build", "make", "produce"],
+    "analyze": ["examine", "inspect", "check", "review", "score", "evaluate"],
+    "deploy": ["build", "publish", "release"],
+    "test": ["validate", "check", "verify"],
+    "music": ["audio", "song", "sound", "suno"],
+    "image": ["picture", "photo", "visual", "illustration"],
+    "video": ["film", "movie", "clip", "shot", "cinematic"],
+    "document": ["manual", "docs", "documentation", "readme"],
+    "task": ["todo", "work", "job", "loop", "queue"],
+    "agent": ["bot", "nelly", "agatha"],
+    "content": ["media", "post", "blog", "story", "article"],
+    "showcase": ["demo", "present", "portfolio", "exhibit"],
+    "handover": ["session", "continuity", "resume", "context"],
+    "automate": ["loop", "batch", "schedule", "repeat", "monitor"],
+    "store": ["save", "record", "persist", "remember"]
+  }
+}

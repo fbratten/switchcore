@@ -1,0 +1,128 @@
+{
+  "_description": "Predefined multi-step workflow templates. Each pattern has trigger tokens (matched against user queries) and an ordered list of steps with categories for tool resolution.",
+  "_version": "0.4.0",
+  "_usage": "Tokenize the user query, compute overlap with each pattern's trigger_tokens. Best match (highest overlap ratio) determines the workflow. Each step's category is used to filter tool candidates.",
+  "patterns": [
+    {
+      "name": "content_creation",
+      "trigger_tokens": ["create", "generate", "write", "blog", "post", "story", "content", "article", "prompt"],
+      "description": "Content creation pipeline: analyze, brief, generate, validate, store",
+      "steps": [
+        {"description": "Analyze the topic or source material", "category": "analysis", "required": true},
+        {"description": "Generate a content brief", "category": "analysis", "required": true},
+        {"description": "Generate the content prompt", "category": "content_text", "required": true},
+        {"description": "Validate the generated prompt", "category": "quality", "required": true},
+        {"description": "Store result in memory", "category": "memory", "required": false}
+      ]
+    },
+    {
+      "name": "video_production",
+      "trigger_tokens": ["video", "film", "movie", "clip", "shot", "cinematic"],
+      "description": "Video pipeline: story beats, shot list, video prompt, platform format",
+      "steps": [
+        {"description": "Create story beats or scene template", "category": "content_narrative", "required": true},
+        {"description": "Generate shot list", "category": "content_video", "required": true},
+        {"description": "Convert scene to video prompt", "category": "content_video", "required": true},
+        {"description": "Format for target platform", "category": "content_video", "required": true}
+      ]
+    },
+    {
+      "name": "image_generation",
+      "trigger_tokens": ["image", "picture", "photo", "visual", "illustration"],
+      "description": "Image pipeline: generate prompt, format for platform, create variations",
+      "steps": [
+        {"description": "Generate image prompt from scene or description", "category": "content_image", "required": true},
+        {"description": "Format for target image platform", "category": "content_image", "required": true},
+        {"description": "Generate style variations", "category": "content_image", "required": false}
+      ]
+    },
+    {
+      "name": "music_creation",
+      "trigger_tokens": ["music", "audio", "song", "sound", "suno"],
+      "description": "Music pipeline: analyze intent, generate prompt, format for platform",
+      "steps": [
+        {"description": "Analyze music intent and style", "category": "content_music", "required": true},
+        {"description": "Generate music prompt", "category": "content_music", "required": true},
+        {"description": "Format for audio platform", "category": "content_music", "required": true}
+      ]
+    },
+    {
+      "name": "agent_communication",
+      "trigger_tokens": ["message", "nelly", "send", "communicate", "agent", "tell", "ping"],
+      "description": "Agent messaging: discover, send, track, poll, acknowledge",
+      "steps": [
+        {"description": "Discover available agents", "category": "messaging", "required": true},
+        {"description": "Send the message", "category": "messaging", "required": true},
+        {"description": "Check delivery status", "category": "messaging", "required": false},
+        {"description": "Poll for reply", "category": "messaging", "required": true},
+        {"description": "Acknowledge reply", "category": "messaging", "required": true}
+      ]
+    },
+    {
+      "name": "knowledge_management",
+      "trigger_tokens": ["remember", "store", "recall", "knowledge", "memory", "fact", "learn", "entity"],
+      "description": "Knowledge storage: search existing, create entity, store, relate",
+      "steps": [
+        {"description": "Search existing memories", "category": "memory", "required": true},
+        {"description": "Create entity if needed", "category": "memory", "required": false},
+        {"description": "Store the new memory", "category": "memory", "required": true},
+        {"description": "Create relationships if applicable", "category": "memory", "required": false}
+      ]
+    },
+    {
+      "name": "mcp_server_development",
+      "trigger_tokens": ["build", "mcp", "server", "pattern", "tool"],
+      "description": "MCP server building: analyze, define patterns, generate, validate, document",
+      "steps": [
+        {"description": "Analyze source logs or patterns", "category": "mcp_building", "required": true},
+        {"description": "Define and score patterns", "category": "mcp_building", "required": true},
+        {"description": "Generate MCP server code", "category": "mcp_building", "required": true},
+        {"description": "Validate the generated server", "category": "quality", "required": true},
+        {"description": "Generate documentation", "category": "documentation", "required": false}
+      ]
+    },
+    {
+      "name": "project_showcase",
+      "trigger_tokens": ["showcase", "demo", "present", "portfolio", "exhibit"],
+      "description": "Showcase pipeline: init, extract, generate demo, security scan",
+      "steps": [
+        {"description": "Initialize showcase structure", "category": "showcase", "required": true},
+        {"description": "Extract project content", "category": "showcase", "required": true},
+        {"description": "Generate interactive demo", "category": "showcase", "required": true},
+        {"description": "Validate for security leaks", "category": "showcase", "required": true}
+      ]
+    },
+    {
+      "name": "documentation_generation",
+      "trigger_tokens": ["document", "manual", "docs", "readme", "documentation"],
+      "description": "Documentation pipeline: analyze, init, generate sections, build",
+      "steps": [
+        {"description": "Analyze project structure", "category": "documentation", "required": true},
+        {"description": "Initialize manual", "category": "documentation", "required": true},
+        {"description": "Generate sections", "category": "documentation", "required": true},
+        {"description": "Build complete manual", "category": "documentation", "required": true}
+      ]
+    },
+    {
+      "name": "task_automation",
+      "trigger_tokens": ["automate", "loop", "batch", "schedule", "repeat", "monitor", "queue"],
+      "description": "Task automation: queue task, run loop, schedule follow-up, monitor",
+      "steps": [
+        {"description": "Add task to queue", "category": "automation", "required": true},
+        {"description": "Run the task loop", "category": "automation", "required": true},
+        {"description": "Schedule follow-up check", "category": "follow_up", "required": false},
+        {"description": "Monitor loop metrics", "category": "automation", "required": false}
+      ]
+    },
+    {
+      "name": "session_handover",
+      "trigger_tokens": ["handover", "session", "continuity", "resume"],
+      "description": "Session handover: summarize to memory, generate doc, store decisions",
+      "steps": [
+        {"description": "Summarize session to memory", "category": "memory", "required": true},
+        {"description": "Generate handover document", "category": "handover", "required": true},
+        {"description": "Store key decisions", "category": "memory", "required": false}
+      ]
+    }
+  ]
+}

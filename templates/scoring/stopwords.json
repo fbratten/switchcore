@@ -1,0 +1,12 @@
+{
+  "_description": "Common English stopwords filtered from search queries before scoring. Tokens matching these are removed to improve signal-to-noise ratio.",
+  "_version": "0.4.0",
+  "_usage": "Load and pass as a set to the tokenizer. Any token in this set is excluded from scoring.",
+  "stopwords": [
+    "a", "an", "the", "to", "for", "and", "or", "is", "in", "of", "with",
+    "that", "this", "it", "on", "from", "by", "at", "be", "do", "my", "i",
+    "we", "can", "how", "what", "which", "use", "using", "want", "need",
+    "please", "me", "all", "get", "set", "has", "have", "been", "will",
+    "would", "should", "could", "about", "into", "some", "them", "then"
+  ]
+}

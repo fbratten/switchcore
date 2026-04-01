@@ -1,0 +1,28 @@
+{
+  "_description": "Tool category definitions. Each category maps to a set of tool name prefixes or patterns. Used for filtered scoring — when a workflow step specifies a category, only tools matching that category are considered.",
+  "_version": "0.4.0",
+  "_usage": "A tool matches a category if its name starts with (or contains) any of the category's patterns.",
+  "categories": {
+    "messaging": ["comm_"],
+    "memory": ["memory_"],
+    "discovery": ["list_available", "list_all_tools", "describe_server", "refresh"],
+    "analysis": ["analyze", "classify", "score_content", "identify_content", "discover_video", "semantic_outlier", "batch_analyze_sources"],
+    "content_text": ["generate_post", "generate_blog", "generate_story", "generate_chapter", "generate_script"],
+    "content_narrative": ["create_character", "define_story_beats", "create_scene"],
+    "content_video": ["scene_to_video", "generate_shot", "format_video", "generate_video"],
+    "content_image": ["scene_to_image", "generate_image", "format_image"],
+    "content_music": ["generate_music", "format_music", "analyze_music", "get_music_platform"],
+    "content_scenario": ["create_scenario", "compose_scenario", "prepare_scenario", "restore_scenario", "list_scenario"],
+    "content_vocab": ["list_vocabularies", "get_vocabulary", "lookup_term", "get_terms_requiring", "validate_term"],
+    "content_exec": ["execute_prompt", "list_providers", "get_execution", "validate_provider", "can_execute"],
+    "quality": ["validate", "check_server", "suggest_fixes"],
+    "mcp_building": ["analyze_log", "get_log_content", "find_recurring", "define_pattern", "list_patterns", "score_patterns", "generate_preview", "generate_mcp", "validate_mcp", "store_pattern", "search_patterns", "learn_outcome", "suggest_similar", "run_pipeline", "compare_existing", "batch_analyze"],
+    "documentation": ["init_manual", "analyze_project", "generate_section", "update_manual", "build_manual", "list_helper"],
+    "showcase": ["init_showcase", "list_templates", "extract_content", "generate_demo", "build_showcase", "diff_showcase", "validate_showcase"],
+    "automation": ["add_task", "run_loop", "check_status", "set_loop_state", "reset_task", "list_tasks", "get_task", "get_task_history", "configure_breaker", "configure_skills", "get_events", "get_loop_metrics"],
+    "follow_up": ["loop_schedule", "loop_check", "loop_list", "loop_cancel", "loop_history", "loop_dashboard", "loop_batch", "loop_write"],
+    "handover": ["generate_handover", "session_resume", "generate_workspace", "workspace_resume"],
+    "context": ["assemble_context", "compose_scenarios"],
+    "extraction": ["ui_snapshot"]
+  }
+}

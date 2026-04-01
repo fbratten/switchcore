@@ -1,0 +1,27 @@
+{
+  "_description": "Scoring weight configuration for keyword-based tool recommendation. Controls how much each match type contributes to the final score.",
+  "_version": "0.4.0",
+  "_usage": "Multiply the base score by the weight for each match location. Higher weights mean stronger signal.",
+  "weights": {
+    "name_match": 3.0,
+    "description_match": 1.5,
+    "param_match": 1.0,
+    "server_match": 0.5,
+    "substring_bonus": 0.8,
+    "synonym_name_match": 1.5,
+    "synonym_desc_match": 0.7,
+    "synonym_any_match": 0.3,
+    "synonym_weight_multiplier": 0.5
+  },
+  "_notes": {
+    "name_match": "Query token found in tool name (strongest signal)",
+    "description_match": "Query token found in tool description",
+    "param_match": "Query token found in parameter names/descriptions",
+    "server_match": "Query token found in server name/instructions",
+    "substring_bonus": "Partial match bonus (token contains or is contained by name token, min 3 chars)",
+    "synonym_name_match": "Synonym token found in tool name",
+    "synonym_desc_match": "Synonym token found in tool description",
+    "synonym_any_match": "Synonym token found anywhere in tool record",
+    "synonym_weight_multiplier": "Synonyms count as 0.5 tokens when normalizing score by query length"
+  }
+}

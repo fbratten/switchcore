@@ -1,0 +1,128 @@
+{
+  "_description": "Mock MCP server and tool data for unit testing. Provides a minimal but realistic set of servers with tools for testing scoring, workflows, and routing logic.",
+  "_version": "0.4.0",
+  "_usage": "Load this file and construct ServerInfo/ToolInfo objects from the data. See fixtures.py for a ready-made factory function.",
+  "servers": {
+    "agent-comm": {
+      "discovered": true,
+      "server_version": "1.26.0",
+      "tools": [
+        {
+          "name": "comm_send",
+          "description": "Send a message from one agent to another",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "from_agent": {"type": "string", "description": "Sender agent ID"},
+              "to_agent": {"type": "string", "description": "Recipient agent ID"},
+              "body": {"type": "string", "description": "Message body text"}
+            }
+          },
+          "annotations": {"readOnlyHint": false}
+        },
+        {
+          "name": "comm_poll",
+          "description": "Poll for incoming messages addressed to an agent",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "agent_id": {"type": "string", "description": "Agent ID to poll for"}
+            }
+          },
+          "annotations": {"readOnlyHint": false}
+        },
+        {
+          "name": "comm_discover_agents",
+          "description": "Discover registered agents by capability",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "capability": {"type": "string", "description": "Filter by capability"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        }
+      ]
+    },
+    "minna-memory": {
+      "discovered": true,
+      "server_version": "1.26.0",
+      "tools": [
+        {
+          "name": "memory_store",
+          "description": "Store a memory about an entity",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "entity": {"type": "string", "description": "Entity name"},
+              "attribute": {"type": "string", "description": "Attribute name"},
+              "value": {"type": "string", "description": "Memory value"}
+            }
+          },
+          "annotations": {"readOnlyHint": false}
+        },
+        {
+          "name": "memory_search",
+          "description": "Full-text search across all memories",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {"type": "string", "description": "Search query"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        },
+        {
+          "name": "memory_recall",
+          "description": "Recall memories optionally filtered by entity",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "entity": {"type": "string", "description": "Filter by entity name"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        }
+      ]
+    },
+    "content-mcp": {
+      "discovered": true,
+      "server_version": "2.14.5",
+      "tools": [
+        {
+          "name": "generate_image_prompt",
+          "description": "Generate a general image prompt",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "description": {"type": "string", "description": "Image description"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        },
+        {
+          "name": "define_story_beats",
+          "description": "Generate story beats for a narrative",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "premise": {"type": "string", "description": "Story premise"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        },
+        {
+          "name": "generate_music_prompt",
+          "description": "Generate music prompt for audio platforms",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "genre": {"type": "string", "description": "Music genre"}
+            }
+          },
+          "annotations": {"readOnlyHint": true}
+        }
+      ]
+    }
+  }
+}

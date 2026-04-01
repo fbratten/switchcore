@@ -1,0 +1,15 @@
+[project]
+name = "mcp-router"
+version = "0.4.0"
+description = "MCP Meta-Router (Tool Compass) — discovers, indexes, and manages all local MCP servers with smart routing"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mcp-router = "src.server:mcp.run"

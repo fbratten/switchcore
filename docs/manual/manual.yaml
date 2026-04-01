@@ -1,0 +1,143 @@
+project_name: mcp-router
+project_path: /mnt/c/temp/myprojects/mcp-router
+output_path: docs/manual
+title: MCP Meta-Router Manual
+description: Smart routing layer for MCP tool discovery, context-aware recommendations,
+  and multi-server orchestration.
+version: 1.0.0
+sources:
+- id: readme_root
+  type: readme
+  path: README.md
+  description: Project README with installation and usage
+  priority: 85
+  metadata: {}
+- id: pyproject-16a2a88c
+  type: pyproject
+  path: pyproject.toml
+  description: ''
+  priority: 70
+  metadata:
+    filename: pyproject.toml
+- id: md-c3123dad
+  type: markdown
+  path: docs/GUIDE.md
+  description: ''
+  priority: 50
+  metadata:
+    filename: GUIDE.md
+    directory: docs
+- id: docstring-f9785773
+  type: docstring
+  path: src/server.py
+  description: ''
+  priority: 60
+  metadata:
+    filename: server.py
+    module: server
+- id: folder-readme-465b95c6
+  type: folder_readme
+  path: templates/README.md
+  description: Folder documentation for templates
+  priority: 55
+  metadata:
+    folder: templates
+    depth: 1
+sections:
+- name: user-guide
+  title: User Guide
+  prefix: '01'
+  pages:
+  - title: Getting Started
+    filename: 01-getting-started.md
+    sources: []
+    template: null
+    order: 1
+  - title: Installation
+    filename: 02-installation.md
+    sources: []
+    template: null
+    order: 2
+  - title: Quick Start
+    filename: 03-quick-start.md
+    sources: []
+    template: null
+    order: 3
+  - title: Worked Examples
+    filename: 04-worked-examples.md
+    sources: []
+    template: null
+    order: 4
+  enabled: true
+- name: api-reference
+  title: API Reference
+  prefix: '02'
+  pages:
+  - title: Overview
+    filename: 01-overview.md
+    sources: []
+    template: null
+    order: 1
+  enabled: true
+- name: architecture
+  title: Architecture
+  prefix: '03'
+  pages:
+  - title: System Overview
+    filename: 01-system-overview.md
+    sources: []
+    template: null
+    order: 1
+  - title: Data Models
+    filename: 02-data-models.md
+    sources: []
+    template: null
+    order: 2
+  enabled: true
+- name: reference
+  title: Reference
+  prefix: '04'
+  pages:
+  - title: Configuration
+    filename: 01-configuration.md
+    sources: []
+    template: null
+    order: 1
+  - title: Error Handling
+    filename: 02-error-handling.md
+    sources: []
+    template: null
+    order: 2
+  enabled: true
+- name: appendix
+  title: Appendix
+  prefix: '05'
+  pages:
+  - title: Glossary
+    filename: 01-glossary.md
+    sources: []
+    template: null
+    order: 1
+  - title: FAQ
+    filename: 02-faq.md
+    sources: []
+    template: null
+    order: 2
+  - title: Changelog
+    filename: 03-changelog.md
+    sources: []
+    template: null
+    order: 3
+  enabled: true
+generate_spa: true
+generate_index: true
+created_at: '2026-03-05T17:12:42.592987'
+updated_at: '2026-03-05T17:12:57.876306'
+source_hashes:
+  readme_root: 65ef0d2463d981d7484285db9c6347c2c31f6bc47356085b6c86a6acdb38b856
+  pyproject-16a2a88c: 16a2a88c9bbee5eb8fd60976eacece6c4b2216ca3ed24637f29b317d2dbd33cc
+  md-c3123dad: c3123dadcdee83695164b97410a0e7dc0ea94960c1034cba77da8a50496b7cc1
+  docstring-f9785773: f9785773967d14b46e6b197d8a764b2a0dccd25367d8f7bb47375bfc68df5c10
+  folder-readme-465b95c6: 465b95c6d4925de633ca1e2524ed4e1b3cd8bb64d91e8a2b9ae2ac9e74a7f301
+page_hashes: {}
+page_sources: {}

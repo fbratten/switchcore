@@ -1,0 +1,28 @@
+{
+  "_description": "Template for adding an MCP server entry to .mcp.json. Fill in the placeholders and add to the 'mcpServers' object in your config.",
+  "_version": "0.4.0",
+  "_examples": {
+    "python_fastmcp": {
+      "command": "wsl",
+      "args": ["-d", "Nelly", "-e", "bash", "-c", "cd ~/projects/MY_PROJECT && .venv/bin/python -m src.server"],
+      "env": {}
+    },
+    "python_raw_mcp": {
+      "command": "wsl",
+      "args": ["-d", "Nelly", "-e", "bash", "-c", "cd ~/projects/MY_PROJECT && .venv/bin/python -m mcp run src/server.py"],
+      "env": {}
+    },
+    "node_typescript": {
+      "command": "wsl",
+      "args": ["-d", "Nelly", "-e", "bash", "-c", "cd ~/projects/MY_PROJECT && node dist/index.js"],
+      "env": {}
+    }
+  },
+  "template": {
+    "MY_SERVER_NAME": {
+      "command": "wsl",
+      "args": ["-d", "Nelly", "-e", "bash", "-c", "cd ~/projects/MY_PROJECT && .venv/bin/python -m src.server"],
+      "env": {}
+    }
+  }
+}

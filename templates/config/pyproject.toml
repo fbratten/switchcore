@@ -1,0 +1,21 @@
+# Template: Python MCP Server Project Configuration
+# Copy this file and replace MY_PROJECT / my_project with your project name.
+
+[project]
+name = "MY_PROJECT"
+version = "0.1.0"
+description = "MCP server for ..."
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+MY_PROJECT = "src.server:mcp.run"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
