@@ -13,3 +13,9 @@ dev = ["pytest>=8.0"]
 
 [project.scripts]
 mcp-router = "src.server:mcp.run"
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+ignore = ["E402"]
