@@ -46,7 +46,7 @@ class TestWorkflowPatternsTemplate:
     def test_all_patterns_have_required_fields(self):
         data = load_json("patterns.json")
         for pattern in data["patterns"]:
-            assert "name" in pattern, f"Pattern missing 'name'"
+            assert "name" in pattern, "Pattern missing 'name'"
             assert "trigger_tokens" in pattern, f"Pattern '{pattern.get('name')}' missing 'trigger_tokens'"
             assert "steps" in pattern, f"Pattern '{pattern.get('name')}' missing 'steps'"
             assert "description" in pattern, f"Pattern '{pattern.get('name')}' missing 'description'"

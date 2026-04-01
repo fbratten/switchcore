@@ -19,7 +19,6 @@ def load_json(path: str) -> dict:
 # Add templates/testing to path for importing fixtures
 sys.path.insert(0, str(TEMPLATES / "testing"))
 from fixtures import (
-    load_mock_servers_json,
     make_mock_router,
     make_mock_router_with_timestamps,
     make_single_tool,

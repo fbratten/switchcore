@@ -1,0 +1,21 @@
+project:
+  name: switchcore
+  tagline: MCP Meta-Router - Discovery, inventory, smart routing, and dynamic management
+    for MCP servers
+  status: active
+  license: mit
+  version: null
+showcase:
+  output_folder: /mnt/d/temp/myprojects/_pipeline-staging/switchcore-showcase
+  github_pages: true
+  include: []
+  demos: []
+  exclude:
+  - '**/*.py'
+  - '**/*.js'
+  - '**/*.ts'
+  - '**/.env*'
+  - '**/ai-memory/**'
+  - '**/logs/**'
+  - '**/__pycache__/**'
+contact: null
