@@ -123,3 +123,11 @@ See [`templates/README.md`](templates/README.md) for full details on customizing
 ## Documentation
 
 Full guide with examples, scoring weights, workflow patterns, and troubleshooting: **[docs/GUIDE.md](docs/GUIDE.md)**
+
+## Showcase
+
+See the [switchcore showcase site](https://fbratten.github.io/switchcore-showcase/) for demos and interactive documentation.
+
+## License
+
+MIT - see [LICENSE](LICENSE)
